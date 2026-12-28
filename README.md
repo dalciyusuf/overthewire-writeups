@@ -1,6 +1,6 @@
 # OverTheWire çözüm yazıları
 
-[OverTheWire Bandit](https://overthewire.org/wargames/bandit/) seviyelerini çözerken yazdığım notlar. Her level için: hedef, ne denedim, işe yarayan komut ve neden, ne öğrendim, SOC'ta nerede işe yarar.
+[OverTheWire Bandit](https://overthewire.org/wargames/bandit/) seviyelerini çözerken yazdığım notlar. Her level için: hedef, ne denedim, işe yarayan komut ve neden, ne öğrendim.
 
 > **Parola paylaşılmaz.** Bu depoda hiçbir seviyenin parolası ya da private key'i yoktur ([OverTheWire kuralları](https://overthewire.org/rules/)). Çözmeyi düşünüyorsan önce kendin dene.
 

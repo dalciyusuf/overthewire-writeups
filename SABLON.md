@@ -16,5 +16,3 @@
 <!-- Her parça ve seçenek ne yapıyor? Parolayı ve çıktıda görünen parolayı yazma: <parola> yaz. -->
 
 ## Ne öğrendim
-
-## SOC'ta nerede işe yarar
