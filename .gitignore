@@ -1,0 +1,9 @@
+# Parola notu ve key dosyaları bu klasöre hiç konmamalı; yine de konursa git almasın.
+*.private
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+*parola*.txt
+*sifre*.txt
+*password*.txt
