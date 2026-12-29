@@ -57,7 +57,6 @@ ssh bandit0@bandit.labs.overthewire.org -p 2220
 
 - `bandit/`: her level bir dosya, `level-05.md` = `Level 4 → 5`
 - `SABLON.md`: yazı şablonu
-- `sifre-tara.ps1`: commit öncesi parola ve private key taraması (resimlerin içini okuyamaz, onlar gözle kontrol edilir)
 
 ## Teşekkür
 
