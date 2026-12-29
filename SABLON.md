@@ -15,4 +15,8 @@
 
 <!-- Her parça ve seçenek ne yapıyor? Parolayı ve çıktıda görünen parolayı yazma: <parola> yaz. -->
 
+## Başka yollar
+
+<!-- Aynı sonuca götüren diğer komutlar. Yoksa bölümü sil. -->
+
 ## Ne öğrendim
