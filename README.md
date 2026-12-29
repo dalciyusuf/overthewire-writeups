@@ -1,6 +1,6 @@
 # OverTheWire çözüm yazıları
 
-[OverTheWire Bandit](https://overthewire.org/wargames/bandit/) seviyelerini çözerken yazdığım notlar. Her level için: hedef, ne denedim, işe yarayan komut ve neden, ne öğrendim.
+[OverTheWire Bandit](https://overthewire.org/wargames/bandit/) seviyelerini çözerken yazdığım notlar. Kısa kısa: ne denedim, nerede takıldım, nasıl çözdüm.
 
 > **Parola paylaşılmaz.** Bu depoda hiçbir seviyenin parolası ya da private key'i yoktur ([OverTheWire kuralları](https://overthewire.org/rules/)). Çözmeyi düşünüyorsan önce kendin dene.
 
@@ -18,12 +18,12 @@ ssh bandit0@bandit.labs.overthewire.org -p 2220
 
 | Level | Konu | Yazı |
 | --- | --- | :---: |
-| 0 | [SSH ile bağlanmak](https://overthewire.org/wargames/bandit/bandit0.html) | ⬜ |
-| 0 → 1 | [Dosya okumak](https://overthewire.org/wargames/bandit/bandit1.html) | ⬜ |
-| 1 → 2 | [Alışılmadık dosya adı](https://overthewire.org/wargames/bandit/bandit2.html) | ⬜ |
-| 2 → 3 | [Boşluklu dosya adı](https://overthewire.org/wargames/bandit/bandit3.html) | ⬜ |
-| 3 → 4 | [Gizli dosya](https://overthewire.org/wargames/bandit/bandit4.html) | ⬜ |
-| 4 → 5 | [Dosya türünü ayırt etmek](https://overthewire.org/wargames/bandit/bandit5.html) | ⬜ |
+| 0 | [SSH ile bağlanmak](https://overthewire.org/wargames/bandit/bandit0.html) | ✅ |
+| 0 → 1 | [Dosya okumak](https://overthewire.org/wargames/bandit/bandit1.html) | ✅ |
+| 1 → 2 | [Alışılmadık dosya adı](https://overthewire.org/wargames/bandit/bandit2.html) | ✅ |
+| 2 → 3 | [Boşluklu dosya adı](https://overthewire.org/wargames/bandit/bandit3.html) | ✅ |
+| 3 → 4 | [Gizli dosya](https://overthewire.org/wargames/bandit/bandit4.html) | ✅ |
+| 4 → 5 | [Dosya türünü ayırt etmek](https://overthewire.org/wargames/bandit/bandit5.html) | ✅ |
 | 5 → 6 | [Özelliklerine göre dosya aramak](https://overthewire.org/wargames/bandit/bandit6.html) | ⬜ |
 | 6 → 7 | [Sunucu genelinde arama](https://overthewire.org/wargames/bandit/bandit7.html) | ⬜ |
 | 7 → 8 | [Dosya içinde arama](https://overthewire.org/wargames/bandit/bandit8.html) | ⬜ |
@@ -56,6 +56,7 @@ ssh bandit0@bandit.labs.overthewire.org -p 2220
 ## Düzen
 
 - `bandit/`: her level bir dosya, `level-05.md` = `Level 4 → 5`
+- `KOMUTLAR.md`: öğrendiğim komutlar, işaretler ve sık hatalar
 - `SABLON.md`: yazı şablonu
 
 ## Teşekkür
